@@ -345,3 +345,7 @@ Oluşturulan test verisi:
 ## Katkıda Bulunma
 
 Bu proje distributed systems ve database problemlerini öğrenmek ve denemek için tasarlanmıştır. Yeni pattern'ler, çözümler ve örnekler ekleyebilirsiniz.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
